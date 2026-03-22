@@ -4,6 +4,16 @@ A cost-optimized intelligent tutoring system for rural, low-bandwidth settings.
 
 It ingests full state-board textbook PDFs once, builds a local index, and answers curriculum-aligned questions using **Context Pruning** to avoid sending irrelevant chapters to the LLM.
 
+## Tech Stack
+
+- **Backend**: Python, Flask
+- **Frontend**: HTML, CSS, JavaScript
+- **CLI**: Typer
+- **Data Processing**: scikit-learn, NumPy
+- **PDF Handling**: pypdf
+- **API Communication**: requests
+- **Environment Management**: python-dotenv
+
 ## Why This Solves The Problem
 
 - Ingests large PDFs and stores chunked index so each query does not re-process full documents.
