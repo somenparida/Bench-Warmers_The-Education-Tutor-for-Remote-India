@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "edu-tutor-remote-india"
+version = "0.1.0"
+description = "Cost-optimized textbook tutor with context pruning"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+  "typer==0.12.5",
+  "pypdf==4.3.1",
+  "scikit-learn==1.5.2",
+  "numpy==2.1.1",
+  "rich==13.8.1",
+  "requests==2.32.5",
+  "Flask==3.0.3",
+]
+
+[project.scripts]
+edu-tutor = "tutor.cli:app"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]

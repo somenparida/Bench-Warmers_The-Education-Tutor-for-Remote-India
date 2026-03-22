@@ -1,0 +1,8 @@
+# Created by .NET Core SDK, things to ignore
+*.pyc
+*.egg-info/
+__pycache__/
+.env
+data/index/
+data/pdfs/
+.vscode/
